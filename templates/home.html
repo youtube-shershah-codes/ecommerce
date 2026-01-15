@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<section class="section-intro py-4 sm:py-6 lg:py-8">
+    <div class="container mx-auto px-4">
+
+    <div class="intro-banner-wrap overflow-hidden rounded-lg">
+        <img src="{% static 'src/images/banners/1.jpg' %}" class="w-full h-auto block object-cover rounded-lg shadow-sm">
+    </div>
+
+    </div> 
+</section>
+
+
+<section class="section-name py-8">
+    <div class="container mx-auto px-4">
+
+    <header class="flex justify-between items-center mb-6">
+        <h3 class="text-2xl font-semibold text-gray-800">Popular products</h3>
+        <a href="./store.html" class="px-4 py-2 border border-blue-600 text-blue-600 rounded hover:bg-blue-600 hover:text-white transition-colors duration-200">See all</a>
+    </header><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div class="w-full">
+            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden h-full">
+                <a href="./product-detail.html" class="block bg-white h-52 flex items-center justify-center overflow-hidden"> 
+                    <img src="{% static 'src/images/items/1.jpg' %}" class="object-contain h-full w-full"> 
+                </a>
+                <figcaption class="p-4 border-t border-gray-100">
+                    <a href="./product-detail.html" class="text-gray-700 hover:text-blue-600 font-medium block truncate">Just another product name</a>
+                    <div class="text-gray-900 font-bold mt-1 text-lg">$179.00</div>
+                </figcaption>
+            </div>
+        </div> 
+
+        <div class="w-full">
+            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden h-full">
+                <a href="./product-detail.html" class="block bg-white h-52 flex items-center justify-center overflow-hidden"> 
+                    <img src="{% static 'src/images/items/2.jpg' %}" class="object-contain h-full w-full"> 
+                </a>
+                <figcaption class="p-4 border-t border-gray-100">
+                    <a href="./product-detail.html" class="text-gray-700 hover:text-blue-600 font-medium block truncate">Some item name here</a>
+                    <div class="text-gray-900 font-bold mt-1 text-lg">$280.00</div>
+                </figcaption>
+            </div>
+        </div>
+
+        <div class="w-full">
+            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden h-full">
+                <a href="./product-detail.html" class="block bg-white h-52 flex items-center justify-center overflow-hidden"> 
+                    <img src="{% static 'src/images/items/3.jpg' %}" class="object-contain h-full w-full"> 
+                </a>
+                <figcaption class="p-4 border-t border-gray-100">
+                    <a href="./product-detail.html" class="text-gray-700 hover:text-blue-600 font-medium block truncate">Great product name here</a>
+                    <div class="text-gray-900 font-bold mt-1 text-lg">$56.00</div>
+                </figcaption>
+            </div>
+        </div>
+
+        <div class="w-full">
+            <div class="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden h-full">
+                <a href="./product-detail.html" class="block bg-white h-52 flex items-center justify-center overflow-hidden"> 
+                    <img src="{% static 'src/images/items/4.jpg' %}" class="object-contain h-full w-full"> 
+                </a>
+                <figcaption class="p-4 border-t border-gray-100">
+                    <a href="./product-detail.html" class="text-gray-700 hover:text-blue-600 font-medium block truncate">Just another product name</a>
+                    <div class="text-gray-900 font-bold mt-1 text-lg">$179.00</div>
+                </figcaption>
+            </div>
+        </div>
+
+        </div> </div>
+    </section>
+{% endblock %}

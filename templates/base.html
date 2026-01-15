@@ -1,0 +1,121 @@
+<!doctype html>
+{% load static %}
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="{% static '/src/output.css' %}" rel="stylesheet">
+  
+  <script src="https://kit.fontawesome.com/a2bb067a95.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  
+<header class="bg-white border-b border-gray-200">
+    <nav class="p-0 border-b border-gray-100 hidden sm:block">
+        <div class="container mx-auto px-4 flex flex-wrap items-center justify-between">
+            <ul class="flex list-none">
+                <li class="relative group">
+                    <a href="#" class="block py-2 px-3 text-gray-600 hover:text-blue-600 text-sm"> English </a>
+                </li>
+                <li class="relative group">
+                    <a href="#" class="block py-2 px-3 text-gray-600 hover:text-blue-600 text-sm"> USD </a>
+                </li>
+            </ul>
+            <ul class="flex list-none">
+                <li><a href="#" class="block py-2 px-3 text-gray-600 hover:text-blue-600 text-sm"> <i class="fa fa-envelope mr-1"></i> Email </a></li>
+                <li><a href="#" class="block py-2 px-3 text-gray-600 hover:text-blue-600 text-sm"> <i class="fa fa-phone mr-1"></i> Call us </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="py-4 border-b border-gray-200">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                
+                <div class="w-full sm:w-auto flex justify-between items-center lg:w-1/6">
+                    <a href="./" class="inline-block">
+                       <h1 class="bg-white text-gray-500 font-bold text-2xl">Wela Coder</h1>
+                    </a>
+                    <button class="sm:hidden text-gray-600 border p-2 rounded" type="button">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                </div>
+
+                <div class="flex items-center space-x-2 justify-center lg:justify-start w-full lg:w-max">
+                    <div class="relative group">
+                        <button type="button" class="bg-blue-600 text-white px-4 py-2 rounded flex items-center hover:bg-blue-700 transition">
+                            <i class="fa fa-bars mr-2"></i> All category
+                        </button>
+                        <div class="absolute z-50 hidden group-hover:block bg-white border border-gray-200 rounded shadow-lg mt-1 w-64">
+                            <a class="block px-4 py-2 hover:bg-gray-100 text-sm" href="#">Machinery / Mechanical Parts / Tools </a>
+                            <a class="block px-4 py-2 hover:bg-gray-100 text-sm" href="#">Consumer Electronics / Home Appliances </a>
+                            <a class="block px-4 py-2 hover:bg-gray-100 text-sm" href="#">Auto / Transportation</a>
+                            <a class="block px-4 py-2 hover:bg-gray-100 text-sm" href="#">Apparel / Textiles / Timepieces </a>
+                            <a class="block px-4 py-2 hover:bg-gray-100 text-sm" href="#">Home & Garden / Construction / Lights </a>
+                            <a class="block px-4 py-2 hover:bg-gray-100 text-sm" href="#">Beauty & Personal Care / Health </a>
+                        </div>
+                    </div>
+                    <a href="./store.html" class="border border-blue-600 text-blue-600 px-4 py-2 rounded hover:bg-blue-50 transition">Store</a>
+                </div>
+
+                <div class="flex-grow w-full lg:w-auto order-last lg:order-none">
+                    <form action="#" class="w-full">
+                        <div class="flex">
+                            <input type="text" class="w-full border border-gray-300 rounded-l px-4 py-2 focus:outline-none focus:border-blue-500" placeholder="Search">
+                            <button class="bg-blue-600 text-white px-5 rounded-r hover:bg-blue-700 transition" type="submit">
+                                <i class="fa fa-search"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="flex items-center justify-end space-x-6">
+                    <div class="text-right">
+                        <small class="block text-gray-500 text-xs">Welcome guest!</small>
+                        <div class="text-sm">
+                            <a href="./signin.html" class="text-blue-600 hover:underline">Sign in</a> 
+                            <span class="text-gray-300 mx-1">|</span>
+                            <a href="./register.html" class="text-blue-600 hover:underline">Register</a>
+                        </div>
+                    </div>
+                    
+                    <a href="./cart.html" class="relative p-2 border border-gray-200 rounded-full hover:bg-gray-50">
+                        <i class="fa fa-shopping-cart text-gray-600"></i>
+                        <span class="absolute -top-1 -right-1 bg-red-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">0</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</header>
+
+  {% block content %}
+  
+  {% endblock %}
+  
+  <footer class="section-footer border-t border-gray-200 bg-white">
+    <div class="container mx-auto px-4">
+        <section class="footer-bottom border-t border-gray-200 py-6 flex flex-col md:flex-row items-center justify-between text-center md:text-left gap-4">
+            
+            <div class="w-full md:w-2/12">
+                <p class="text-gray-500 text-sm"> &copy; 2019 Company name </p>
+            </div>
+
+            <div class="w-full md:w-8/12 md:text-center text-gray-600 text-sm">
+                <span class="px-2 block sm:inline-block mb-2 sm:mb-0">info@pixsellz.io</span>
+                <span class="px-2 block sm:inline-block mb-2 sm:mb-0">+879-332-9375</span>
+                <span class="px-2 block sm:inline-block">Street name 123, Avanue abc</span>
+            </div>
+
+            <div class="w-full md:w-2/12 md:text-right text-gray-400 space-x-2">
+                <i class="fab fa-lg fa-cc-visa"></i>
+                <i class="fab fa-lg fa-cc-paypal"></i>
+                <i class="fab fa-lg fa-cc-mastercard"></i>
+            </div>
+            
+        </section>
+    </div>
+  </footer>
+</body>
+</html>
